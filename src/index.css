@@ -1,0 +1,19 @@
+:root {
+  font-family: Tahoma, Arial, 'Segoe UI', sans-serif;
+  color: #18252a;
+  background: #f5f7f6;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  --green: #2f7662;
+  --green-dark: #245a4c;
+  --green-soft: #eaf3ef;
+  --line: #e5ebe8;
+  --muted: #71807b;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; min-height: 100vh; direction: rtl; }
+button, input, select { font-family: inherit; }
+button { cursor: pointer; }
+input, select { direction: rtl; }
